@@ -1,72 +1,72 @@
 {
   "username": "sandeepbist",
-  "totalContributions": 2158,
-  "shuffleSeed": "2026-11-30",
+  "totalContributions": 2160,
+  "shuffleSeed": "2026-12-01",
   "weaponUpgradeAfterHits": 4,
   "hits": [
     {
-      "date": "2026-02-09",
-      "damage": 1
-    },
-    {
-      "date": "2026-07-14",
-      "damage": 1
-    },
-    {
-      "date": "2026-09-15",
-      "damage": 3
-    },
-    {
-      "date": "2026-05-14",
-      "damage": 3
-    },
-    {
-      "date": "2026-04-10",
+      "date": "2026-05-27",
       "damage": 2
     },
     {
-      "date": "2026-08-28",
-      "damage": 14
+      "date": "2026-02-23",
+      "damage": 2
+    },
+    {
+      "date": "2026-02-22",
+      "damage": 2
+    },
+    {
+      "date": "2026-10-13",
+      "damage": 4
+    },
+    {
+      "date": "2026-09-21",
+      "damage": 109
     },
     {
       "date": "2026-07-18",
       "damage": 3
     },
     {
-      "date": "2026-04-02",
+      "date": "2026-04-15",
       "damage": 2
     },
     {
-      "date": "2026-06-19",
-      "damage": 2
-    },
-    {
-      "date": "2026-05-05",
-      "damage": 1
-    },
-    {
-      "date": "2026-05-16",
-      "damage": 2
-    },
-    {
-      "date": "2026-03-14",
-      "damage": 2
-    },
-    {
-      "date": "2026-08-09",
-      "damage": 3
-    },
-    {
-      "date": "2026-06-01",
-      "damage": 1
+      "date": "2026-09-22",
+      "damage": 43
     },
     {
       "date": "2026-09-02",
       "damage": 157
     },
     {
-      "date": "2026-07-20",
-      "damage": 14
+      "date": "2026-08-09",
+      "damage": 3
+    },
+    {
+      "date": "2026-01-01",
+      "damage": 1
+    },
+    {
+      "date": "2026-08-02",
+      "damage": 2
+    },
+    {
+      "date": "2026-03-22",
+      "damage": 3
+    },
+    {
+      "date": "2026-01-25",
+      "damage": 2
+    },
+    {
+      "date": "2026-05-04",
+      "damage": 1
+    },
+    {
+      "date": "2026-06-08",
+      "damage": 1
     }
   ]
 }
