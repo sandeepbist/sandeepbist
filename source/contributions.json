@@ -3,54 +3,8 @@
     "user": {
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 2315,
+          "totalContributions": 2330,
           "weeks": [
-            {
-              "contributionDays": [
-                {
-                  "date": "2025-12-21",
-                  "contributionCount": 3,
-                  "contributionLevel": "FIRST_QUARTILE",
-                  "weekday": 0
-                },
-                {
-                  "date": "2025-12-22",
-                  "contributionCount": 6,
-                  "contributionLevel": "FIRST_QUARTILE",
-                  "weekday": 1
-                },
-                {
-                  "date": "2025-12-23",
-                  "contributionCount": 2,
-                  "contributionLevel": "FIRST_QUARTILE",
-                  "weekday": 2
-                },
-                {
-                  "date": "2025-12-24",
-                  "contributionCount": 4,
-                  "contributionLevel": "FIRST_QUARTILE",
-                  "weekday": 3
-                },
-                {
-                  "date": "2025-12-25",
-                  "contributionCount": 7,
-                  "contributionLevel": "FIRST_QUARTILE",
-                  "weekday": 4
-                },
-                {
-                  "date": "2025-12-26",
-                  "contributionCount": 5,
-                  "contributionLevel": "FIRST_QUARTILE",
-                  "weekday": 5
-                },
-                {
-                  "date": "2025-12-27",
-                  "contributionCount": 3,
-                  "contributionLevel": "FIRST_QUARTILE",
-                  "weekday": 6
-                }
-              ]
-            },
             {
               "contributionDays": [
                 {
@@ -2440,6 +2394,16 @@
                   "contributionCount": 0,
                   "contributionLevel": "NONE",
                   "weekday": 6
+                }
+              ]
+            },
+            {
+              "contributionDays": [
+                {
+                  "date": "2026-12-27",
+                  "contributionCount": 15,
+                  "contributionLevel": "FIRST_QUARTILE",
+                  "weekday": 0
                 }
               ]
             }
